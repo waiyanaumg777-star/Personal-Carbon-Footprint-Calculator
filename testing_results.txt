@@ -1,0 +1,17 @@
+test_each_region (test_carbon_footprint.CalculationTests.test_each_region) ... ok
+test_recommendation_branches (test_carbon_footprint.CalculationTests.test_recommendation_branches) ... ok
+test_reference_calculation (test_carbon_footprint.CalculationTests.test_reference_calculation) ... ok
+test_end_of_input_closes_cleanly (test_carbon_footprint.ConsoleTests.test_end_of_input_closes_cleanly) ... ok
+test_invalid_inputs_and_zero_recovery (test_carbon_footprint.ConsoleTests.test_invalid_inputs_and_zero_recovery) ... ok
+test_new_calculation_replaces_previous_one (test_carbon_footprint.ConsoleTests.test_new_calculation_replaces_previous_one) ... ok
+test_normal_menu_and_latest_estimate (test_carbon_footprint.ConsoleTests.test_normal_menu_and_latest_estimate) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.592s
+
+OK
+
+Environment: Windows, Python 3.14.2
+Command: python -m unittest -v
+Reference scenario: 300 kWh / 3 residents, 40 L petrol, 10 L diesel, Peninsular grid.
+Expected and observed: 74.00 electricity + 93.91 petrol + 26.89 diesel = 194.80 kg CO2e.
